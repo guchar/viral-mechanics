@@ -1,0 +1,14 @@
+{
+  "name": "viral-mechanics",
+  "owner": { "name": "@chargu_" },
+  "metadata": {
+    "description": "Vlad Svitanko's field guide \"How Algorithms Decide What Goes Viral\" as a Claude skill that refines your X posts."
+  },
+  "plugins": [
+    {
+      "name": "viral-mechanics",
+      "source": "./skills/viral-mechanics",
+      "description": "Paste a draft tweet; it runs Vlad Svitanko's 60-second check and ten mechanics, then rewrites it in your voice."
+    }
+  ]
+}

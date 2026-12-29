@@ -1,0 +1,10 @@
+{
+  "name": "viral-mechanics",
+  "description": "Refine X posts with Vlad Svitanko's field guide \"How Algorithms Decide What Goes Viral\": his 60-second check, ten mechanics and three archetypes. Paste a draft; get the new copy, what changed and why.",
+  "version": "1.0.0",
+  "author": { "name": "@chargu_" },
+  "homepage": "https://github.com/guchar/viral-mechanics",
+  "repository": "https://github.com/guchar/viral-mechanics",
+  "license": "MIT",
+  "keywords": ["x", "twitter", "tweet", "writing", "viral", "social", "skill"]
+}
